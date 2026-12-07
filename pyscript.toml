@@ -1,0 +1,8 @@
+# List the libraries your program imports that aren't built into Python,
+# for example: packages = ["numpy", "pandas"]
+packages = []
+
+# If your program is split into more than one .py file, remove the # from
+# the next two lines and list each extra file, one per line.
+# [files]
+# "./helpers.py" = "./helpers.py"
