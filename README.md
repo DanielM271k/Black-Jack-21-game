@@ -7,4 +7,4 @@ This program generates a randomly shuffled deck and has users play games of blac
 
 ## Videos
 - [code walkthrough] (https://youtu.be/po7rVMDK6PE)
-- [code demo] 
+- [code demo] (https://youtu.be/x6htshYeDVE)
